@@ -94,6 +94,6 @@ Vercel, who make the AI SDK, have no part in this package.
 
 ## Help
 
-Guide in Arabic and English: [Domain tools for AI agents](https://arabyhost.com/en/guides/domain-tools-for-ai-agents/). Questions: [support@arabyhost.com](mailto:support@arabyhost.com) or an [issue](https://github.com/arabyhost/ai-sdk-domains/issues).
+Guide in Arabic and English: [Domain tools for AI agents](https://arabyhost.com/en/guides/domain-tools-for-ai-agents/#with-vercels-ai-sdk). Questions: [support@arabyhost.com](mailto:support@arabyhost.com) or an [issue](https://github.com/arabyhost/ai-sdk-domains/issues).
 
 MIT licence.
